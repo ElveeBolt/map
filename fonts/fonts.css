@@ -1,0 +1,28 @@
+/* Шрифт проєкту — Arsenal (з брендбуку МДУ).
+   Усі файли лежать у цій папці (.woff — стиснений, .otf — запасний).
+   */
+
+@font-face{
+  font-family:"Arsenal";
+  src:url("Arsenal-Regular.woff") format("woff"),
+      url("Arsenal-Regular.otf") format("opentype");
+  font-weight:400; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:"Arsenal";
+  src:url("Arsenal-Bold.woff") format("woff"),
+      url("Arsenal-Bold.otf") format("opentype");
+  font-weight:700; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:"Arsenal";
+  src:url("Arsenal-Italic.woff") format("woff"),
+      url("Arsenal-Italic.otf") format("opentype");
+  font-weight:400; font-style:italic; font-display:swap;
+}
+@font-face{
+  font-family:"Arsenal";
+  src:url("Arsenal-BoldItalic.woff") format("woff"),
+      url("Arsenal-BoldItalic.otf") format("opentype");
+  font-weight:700; font-style:italic; font-display:swap;
+}
